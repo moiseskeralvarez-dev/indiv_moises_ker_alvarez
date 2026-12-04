@@ -30,12 +30,12 @@ public class AgeCategorizer_Activity {
             category = "Senior";
         }
 
-        System.out.println("=========================================");
+        System.out.println("✦✦✦✦✦✦✦------------------------✦✦✦✦✦✦");
         System.out.println("      AGE CATEGORIZER ACTIVITY");
-        System.out.println("=========================================");
+        System.out.println("✦✦✦✦✦✦✦------------------------✦✦✦✦✦✦");
         System.out.println("Age      : " + age);
         System.out.println("Category : " + category);
-        System.out.println("=========================================");
+        System.out.println("✦✦✦✦✦✦✦------------------------✦✦✦✦✦✦");
 
     }
 
