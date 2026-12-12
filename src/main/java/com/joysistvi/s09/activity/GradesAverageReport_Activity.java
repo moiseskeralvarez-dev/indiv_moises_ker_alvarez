@@ -43,7 +43,7 @@ public class GradesAverageReport_Activity {
             scanner.nextLine();
         }
 
-        System.out.println("✦✦✦✦✦✦✦------------------------✦✦✦✦✦✦");
+        System.out.println("\n------- GRADES REPORT --------");
 
         System.out.printf("%-15s", "Student");
 
@@ -73,7 +73,7 @@ public class GradesAverageReport_Activity {
             System.out.printf("%-10.2f%n", studentAverage);
         }
 
-        System.out.println("✦✦✦✦✦✦✦------------------------✦✦✦✦✦✦");
+        System.out.println("-----------------------");
 
         scanner.close();
     }
